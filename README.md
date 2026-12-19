@@ -1,1 +1,1 @@
-# git-team-collaboration-practice
+# GitHub Training Project
