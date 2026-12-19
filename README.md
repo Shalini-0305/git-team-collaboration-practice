@@ -1,1 +1,5 @@
-# GitHub Training Project
+<<<<<<< HEAD
+
+=======
+# Git Team Collaboration Project
+>>>>>>> feature/dev-two
